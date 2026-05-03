@@ -1,0 +1,53 @@
+.hover-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.slider-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.courses-slider {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  gap: 20px;
+  padding: 10px;
+  scrollbar-width: none; /* Firefox */
+}
+
+.courses-slider::-webkit-scrollbar {
+  display: none; /* Chrome */
+}
+
+.course-card {
+  min-width: 280px;
+  flex: 0 0 auto;
+}
+
+.arrow-btn {
+  position: absolute;
+  top: 40%;
+  background: white;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  z-index: 10;
+}
+
+.arrow-btn.left {
+  left: -20px;
+}
+
+.arrow-btn.right {
+  right: -20px;
+}

@@ -1,0 +1,13 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f9f9;
+}
+  .navbar .nav-link:hover,
+.navbar .dropdown-item:hover {
+  color: #7854F7 !important;
+}
+
+.z-index-1000 {
+  z-index: 1000;
+}
+ 

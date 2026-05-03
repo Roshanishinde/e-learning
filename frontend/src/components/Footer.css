@@ -1,0 +1,17 @@
+.custom-footer {
+  background-color: #f9f9f9;  /* Light background */
+  padding: 20px 0;
+  text-align: center;
+  font-size: 0.95rem;
+  color: #333;
+  border-top: 1px solid #ddd;
+}
+
+.footer-link {
+  color: #007bff; /* Bootstrap blue */
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,42 @@
+.goal-selection-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.goal-selection-container h2 {
+  margin-bottom: 30px;
+  font-size: 24px;
+  color: #333;
+} 
+
+.goal-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.goal-card {
+  background: #fff;
+  padding: 15px 20px;
+  border-radius: 8px;
+  text-align: left;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease;
+}
+
+.goal-card:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.goal-card h4 {
+  font-size: 18px;
+  margin-bottom: 6px;
+  color: #222;
+}
+
+.goal-card p {
+  font-size: 14px;
+  color: #555;
+}

@@ -1,0 +1,93 @@
+.hero-section {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  overflow: hidden;
+}
+
+/* Images */
+.carousel-inner img {
+  width: 100%;
+  height: 90vh;
+  object-fit: cover;
+  filter: brightness(1.15) contrast(1.05) saturate(1.05);
+  transition: transform 0.6s ease-in-out;
+}
+
+.carousel-item.active img {
+  transform: scale(1.02); /* subtle zoom on active slide */
+}
+
+/* Caption */
+.carousel-caption {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+  animation: fadeInUp 0.8s ease-in-out;
+}
+
+.carousel-caption h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.carousel-caption p {
+  font-size: 1.3rem;
+  margin-top: 10px;
+}
+
+.carousel-caption .btn {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  padding: 10px 25px;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+.carousel-caption .btn:hover {
+  transform: translateY(-2px);
+  background-color: #0056b3;
+}
+
+/* Dots (Indicators) - PW Style Small & Clean */
+.carousel-indicators {
+  bottom: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 6px; /* spacing between dots */
+}
+
+.carousel-indicators [data-bs-target] {
+  width: 7px; /* smaller size */
+  height: 7px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.5);
+  transition: background-color 0.3s ease, transform 0.25s ease;
+  border: none;
+}
+
+.carousel-indicators [data-bs-target]:hover {
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+.carousel-indicators .active {
+  background-color: #080101ec;
+  transform: scale(1.4); /* pop effect on active */
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -40%);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}

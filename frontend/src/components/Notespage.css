@@ -1,0 +1,40 @@
+.notes-page {
+  padding: 20px;
+}
+
+.notes-heading {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.notes-list {
+  list-style: none;
+  padding: 0;
+}
+
+.note-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f3f3f3;
+  padding: 10px 15px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+}
+
+.note-name {
+  font-weight: 500;
+}
+
+.download-btn {
+  text-decoration: none;
+  background: #007bff;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 4px;
+  transition: 0.2s;
+}
+
+.download-btn:hover {
+  background: #0056b3;
+}
